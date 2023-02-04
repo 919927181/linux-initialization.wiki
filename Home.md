@@ -1,17 +1,18 @@
 Welcome to the linux-initialization wiki!
 
-# .用途：
+### . 用途：
    适用于企业内部 CentOS7 系列服务器初始化、系统安全加固
    参考：https://github.com/WeiyiGeek/SecOpsDev/tree/master/OS-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/Linux
 
-# .问题：
+### . 问题：
    若设置了用户登陆超时，执行 source /etc/profile时报错 -bash: TMOUT: readonly variable，解决方法是 vi /etc/profile将#export TMOUT #readonly TMOUT 注释掉。
  
   注意：设置了密码90天过期，记得到期前更改密码喔！！！
 
-# @包含：
-`
+### . 功能：
 
+```bash
+#
 # [0]  创建SWAP交换分区(默认2G) 
 # [1]  设置网卡静态IP和DNS(按引导输入ip\子网掩码\默认网关)
 #      + <11> 全局配置DNS
@@ -39,4 +40,7 @@ Welcome to the linux-initialization wiki!
 #       Os_Kernel_Upgrade 推荐"离线升级系统内核"
 #       disk_Lvsmanager 磁盘LVS逻辑卷添加与配置\033[32m
 
-`
+```
+### .联系交流：
+
+@Author: liyanjing，@E-mail: [284223249@qq.com](mailto:284223249@qq.com), @wechat: Sd-LiYanJing
