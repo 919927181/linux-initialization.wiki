@@ -44,3 +44,5 @@ Welcome to the linux-initialization wiki!
 ### .联系交流：
 
 @Author: liyanjing，@E-mail: [284223249@qq.com](mailto:284223249@qq.com), @wechat: Sd-LiYanJing
+
+![image](https://user-images.githubusercontent.com/63624034/216745354-ac947d7f-2692-4ded-84c1-9db3faa7952d.png)
